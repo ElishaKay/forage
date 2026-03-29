@@ -36,6 +36,10 @@ Agent encounters a task it can't do
   → Next session: auto-starts, agent already knows how to use it
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/isaac-levine-forage).
+
 ## Quick Start
 
 **Claude Code**
